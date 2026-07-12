@@ -74,19 +74,8 @@ docker compose up --build
 
 ## Deployment
 
-- **Backend** → Render
-- **Frontend** → Vercel 
-## Environment variables
-
-See `backend/.env.example` and `frontend/.env.local.example` for the full list. Key ones:
-
-| Variable | Purpose |
-|---|---|
-| `AI_PROVIDER` | `anthropic` \| `openai` \| `gemini` |
-| `ANTHROPIC_API_KEY` / `ANTHROPIC_MODEL` | Used when `AI_PROVIDER=anthropic` |
-| `BATCH_SIZE` | Rows sent to the LLM per call (default 20) |
-| `MAX_RETRIES` | Retries per failed batch (default 2) |
-| `NEXT_PUBLIC_API_BASE_URL` | Frontend → backend base URL |
+- **Backend** → Render [  https://groweasy-crm-importer-ksmk.onrender.com ]
+- **Frontend** → Vercel [ https://groweasy-crm-importer-phi.vercel.app/ ]
 
 ## Notes / trade-offs
 
