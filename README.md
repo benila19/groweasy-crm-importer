@@ -2,9 +2,6 @@
 
 AI-powered CSV importer that maps leads from **any** CSV layout — Facebook Lead Ads, Google Ads, real-estate CRM exports, sales reports, or hand-built spreadsheets — into the GrowEasy CRM schema, without relying on fixed column names.
 
-**Position applied for:** _Full-Time (replace with Intern if applicable)_
-
----
 
 ## How it works
 
@@ -53,7 +50,6 @@ groweasy-crm-importer/
 ```bash
 cd backend
 cp .env.example .env
-# edit .env and add your ANTHROPIC_API_KEY (or switch AI_PROVIDER + the matching key)
 npm install
 npm run dev        # http://localhost:8080
 ```
@@ -78,9 +74,8 @@ docker compose up --build
 
 ## Deployment
 
-- **Backend** → Render / Railway (set the env vars from `.env.example`, expose port 8080).
-- **Frontend** → Vercel (set `NEXT_PUBLIC_API_BASE_URL` to the deployed backend URL).
-
+- **Backend** → Render
+- **Frontend** → Vercel 
 ## Environment variables
 
 See `backend/.env.example` and `frontend/.env.local.example` for the full list. Key ones:
